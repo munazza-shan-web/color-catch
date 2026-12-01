@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Color Catch">
+<rect width="120" height="120" rx="25" fill="#242e49"/>
+<circle cx="38" cy="43" r="12" fill="#67efd2"/>
+<rect x="67" y="26" width="20" height="20" rx="4" fill="#ffbb79"/>
+<path d="M73 55 84 77H62Z" fill="#b7a5ff"/>
+<rect x="24" y="87" width="72" height="9" rx="5" fill="#67efd2"/>
+</svg>

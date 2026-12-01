@@ -1,0 +1,7 @@
+Last updated November 30, 2026
+
+Color Catch runs offline. It does not create accounts, collect personal information through gameplay, or send gameplay data to a server. The game does not include advertising, analytics, or tracking.
+
+Your score and session best are kept in memory while the game is open. They clear when the app closes or the browser reloads. Gameplay does not require access to your contacts, files, camera, microphone, or location.
+
+Stores and browsers may handle data under their own policies. Direct email support is info@mashaweer.net.

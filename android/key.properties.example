@@ -1,0 +1,4 @@
+storeFile=C:/Keys/color-catch-upload.jks
+storePassword=SET_LOCALLY
+keyAlias=upload
+keyPassword=SET_LOCALLY
